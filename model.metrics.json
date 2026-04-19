@@ -1,0 +1,51 @@
+{
+  "data_path": "data/question-tags-sample-data.csv",
+  "seed": 42,
+  "test_size": 0.2,
+  "val_size": 0.2,
+  "preprocessing": {
+    "rows_before": 5000,
+    "rows_after": 5000,
+    "rows_dropped": 0,
+    "unique_tags_before": 2331,
+    "unique_tags_after": 996,
+    "dropped_tag_count": 1335,
+    "singleton_tags_before": 1335,
+    "min_tag_frequency": 2
+  },
+  "validation_metrics": {
+    "split": "Validation",
+    "threshold": 0.6000000000000002,
+    "micro_f1": 0.7547966231772832,
+    "macro_f1": 0.22973388746391835,
+    "samples_f1": 0.7375926226551226,
+    "micro_precision": 0.7577041602465331,
+    "micro_recall": 0.7519113149847095,
+    "hamming_loss": 0.0016940615058324497,
+    "precision_at_3": 0.75375,
+    "recall_at_3": 0.7217083333333335
+  },
+  "test_metrics": {
+    "split": "Test",
+    "threshold": 0.6000000000000002,
+    "micro_f1": 0.758376882877344,
+    "macro_f1": 0.24131193964916864,
+    "samples_f1": 0.742975541125541,
+    "micro_precision": 0.7647241165530069,
+    "micro_recall": 0.7521341463414634,
+    "hamming_loss": 0.0016670201484623541,
+    "precision_at_3": 0.7573333333333333,
+    "recall_at_3": 0.7251166666666665
+  },
+  "num_training_rows": 4000,
+  "num_labels": 984,
+  "validation_unseen_labels": {
+    "unique": 41,
+    "occurrences": 56
+  },
+  "test_unseen_labels": {
+    "unique": 45,
+    "occurrences": 67
+  },
+  "training_runtime_seconds": 69.97
+}
